@@ -1,0 +1,21 @@
+Date,Description,Amount,Payment_Type,Predicted_Category
+2025-10-01,Zomato dinner order,450.0,UPI,Food
+2025-10-01,Uber cab to office,220.5,Card,Transport
+2025-10-01,Netflix subscription,499.0,Card,Entertainment
+2025-10-02,Electricity bill payment,1250.0,NetBanking,Bills
+2025-10-02,Apollo Pharmacy medicine,375.25,UPI,Health
+2025-10-03,Flipkart shopping for clothes,2100.0,Card,Food
+2025-10-03,McDonald's lunch,320.0,Cash,Food
+2025-10-03,Amazon order for electronics,899.0,UPI,Shopping
+2025-10-04,Local bus ticket,50.0,Cash,Transport
+2025-10-04,DMart grocery shopping,1800.75,Card,Food
+2025-10-04,Swiggy dinner,510.0,UPI,Food
+2025-10-05,Taxi ride to airport,600.0,Cash,Transport
+2025-10-05,Hotstar subscription renewal,299.0,Card,Entertainment
+2025-10-06,Petrol for car,1500.0,Card,Food
+2025-10-06,PVR movie tickets,700.0,UPI,Food
+2025-10-06,Mobile phone bill,599.0,NetBanking,Food
+2025-10-07,Coffee with friend,410.0,Cash,Food
+2025-10-07,Ola auto ride,115.0,UPI,Transport
+2025-10-07,Book purchased from Amazon,650.0,Card,Shopping
+2025-10-07,Water bill,300.0,NetBanking,Bills
